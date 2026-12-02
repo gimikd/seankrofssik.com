@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-01T02:31:29+00:00",
+ "updated": "2026-12-02T02:58:33+00:00",
  "source": "https://www.courant.com/author/sean-krofssik/",
  "stories": [
+  {
+   "s": "com",
+   "d": "2026-12-01",
+   "t": "Water main break impacts 3 CT towns, forces water advisory, school closures",
+   "u": "https://www.courant.com/2026/12/01/water-main-break-impacts-three-ct-towns-and-forces-school-closures/"
+  },
+  {
+   "s": "com",
+   "d": "2026-12-01",
+   "t": "A holiday tradition is returning to a CT community. It features treats, giveaways and Santa Claus.",
+   "u": "https://www.courant.com/2026/12/01/a-holiday-tradition-is-returning-to-a-ct-community-it-features-treats-giveaways-and-santa-claus/"
+  },
+  {
+   "s": "biz",
+   "d": "2026-12-01",
+   "t": "New CT restaurant to offer hot stone experience where people ‘feel welcomed and cared about’",
+   "u": "https://www.courant.com/2026/12/01/new-ct-restaurant-to-offer-hot-stone-experience-where-people-feel-welcomed-and-cared-about/"
+  },
   {
    "s": "safety",
    "d": "2026-11-30",
@@ -1179,6 +1197,9 @@
   "https://www.courant.com/2026/11/28/a-popular-ct-city-center-could-soon-include-a-sports-lounge-here-is-what-is-proposed/",
   "https://www.courant.com/2026/11/29/busy-ct-highway-ramp-will-close-this-week-for-about-a-year/",
   "https://www.courant.com/2026/11/30/ct-resident-lieutenant/",
-  "https://www.courant.com/2026/11/30/ct-urban-planning-advocacy-group-envisions-revitalization-of-capital-city-heres-their-plan/"
+  "https://www.courant.com/2026/11/30/ct-urban-planning-advocacy-group-envisions-revitalization-of-capital-city-heres-their-plan/",
+  "https://www.courant.com/2026/12/01/a-holiday-tradition-is-returning-to-a-ct-community-it-features-treats-giveaways-and-santa-claus/",
+  "https://www.courant.com/2026/12/01/new-ct-restaurant-to-offer-hot-stone-experience-where-people-feel-welcomed-and-cared-about/",
+  "https://www.courant.com/2026/12/01/water-main-break-impacts-three-ct-towns-and-forces-school-closures/"
  ]
 }
