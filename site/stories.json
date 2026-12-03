@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-02T02:58:33+00:00",
+ "updated": "2026-12-03T07:46:25+00:00",
  "source": "https://www.courant.com/author/sean-krofssik/",
  "stories": [
+  {
+   "s": "com",
+   "d": "2026-12-02",
+   "t": "Boil water advisory lifted for residents in four CT towns following water main break",
+   "u": "https://www.courant.com/2026/12/02/residents-in-four-ct-towns-remain-under-boil-water-advisory-following-water-main-break/"
+  },
+  {
+   "s": "safety",
+   "d": "2026-12-02",
+   "t": "New CT program looks to get everyone home safely during the holidays. Here’s how to join in.",
+   "u": "https://www.courant.com/2026/12/02/new-ct-program-looks-to-get-everyone-home-safely-during-the-holidays-heres-how-to-join-in/"
+  },
   {
    "s": "com",
    "d": "2026-12-01",
@@ -1200,6 +1212,8 @@
   "https://www.courant.com/2026/11/30/ct-urban-planning-advocacy-group-envisions-revitalization-of-capital-city-heres-their-plan/",
   "https://www.courant.com/2026/12/01/a-holiday-tradition-is-returning-to-a-ct-community-it-features-treats-giveaways-and-santa-claus/",
   "https://www.courant.com/2026/12/01/new-ct-restaurant-to-offer-hot-stone-experience-where-people-feel-welcomed-and-cared-about/",
-  "https://www.courant.com/2026/12/01/water-main-break-impacts-three-ct-towns-and-forces-school-closures/"
+  "https://www.courant.com/2026/12/01/water-main-break-impacts-three-ct-towns-and-forces-school-closures/",
+  "https://www.courant.com/2026/12/02/new-ct-program-looks-to-get-everyone-home-safely-during-the-holidays-heres-how-to-join-in/",
+  "https://www.courant.com/2026/12/02/residents-in-four-ct-towns-remain-under-boil-water-advisory-following-water-main-break/"
  ]
 }
