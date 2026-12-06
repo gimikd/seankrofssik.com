@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-03T07:46:25+00:00",
+ "updated": "2026-12-06T20:42:04+00:00",
  "source": "https://www.courant.com/author/sean-krofssik/",
  "stories": [
+  {
+   "s": "safety",
+   "d": "2026-12-06",
+   "t": "Customers lament closing of a popular CT bread company later this month",
+   "u": "https://www.courant.com/2026/12/06/customers-lament-closing-of-a-popular-ct-bread-company-later-this-month/"
+  },
+  {
+   "s": "biz",
+   "d": "2026-12-06",
+   "t": "CT restaurant closing its doors after more than a decade in business",
+   "u": "https://www.courant.com/2026/12/06/ct-restaurant-hop-haus/"
+  },
+  {
+   "s": "safety",
+   "d": "2026-12-06",
+   "t": "Two people shot in alleged domestic dispute in CT town",
+   "u": "https://www.courant.com/2026/12/06/two-people-shot-in-alleged-domestic-dispute-in-ct-town/"
+  },
+  {
+   "s": "safety",
+   "d": "2026-12-06",
+   "t": "Man dead following hunting-related shooting in CT town, police say",
+   "u": "https://www.courant.com/2026/12/06/man-dead-following-hunting-related-shooting-in-ct-town-police-say/"
+  },
+  {
+   "s": "health",
+   "d": "2026-12-06",
+   "t": "The largest Nordic spa in the U.S. is opening in CT. It looks to immerse guests in nature.",
+   "u": "https://www.courant.com/2026/12/06/the-largest-nordic-spa-in-the-u-s-is-opening-in-ct-it-looks-to-reconnect-guests-with-nature/"
+  },
   {
    "s": "com",
    "d": "2026-12-02",
@@ -1214,6 +1244,11 @@
   "https://www.courant.com/2026/12/01/new-ct-restaurant-to-offer-hot-stone-experience-where-people-feel-welcomed-and-cared-about/",
   "https://www.courant.com/2026/12/01/water-main-break-impacts-three-ct-towns-and-forces-school-closures/",
   "https://www.courant.com/2026/12/02/new-ct-program-looks-to-get-everyone-home-safely-during-the-holidays-heres-how-to-join-in/",
-  "https://www.courant.com/2026/12/02/residents-in-four-ct-towns-remain-under-boil-water-advisory-following-water-main-break/"
+  "https://www.courant.com/2026/12/02/residents-in-four-ct-towns-remain-under-boil-water-advisory-following-water-main-break/",
+  "https://www.courant.com/2026/12/06/ct-restaurant-hop-haus/",
+  "https://www.courant.com/2026/12/06/customers-lament-closing-of-a-popular-ct-bread-company-later-this-month/",
+  "https://www.courant.com/2026/12/06/man-dead-following-hunting-related-shooting-in-ct-town-police-say/",
+  "https://www.courant.com/2026/12/06/the-largest-nordic-spa-in-the-u-s-is-opening-in-ct-it-looks-to-reconnect-guests-with-nature/",
+  "https://www.courant.com/2026/12/06/two-people-shot-in-alleged-domestic-dispute-in-ct-town/"
  ]
 }
