@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-06T20:42:04+00:00",
+ "updated": "2026-12-08T02:34:30+00:00",
  "source": "https://www.courant.com/author/sean-krofssik/",
  "stories": [
+  {
+   "s": "safety",
+   "d": "2026-12-07",
+   "t": "Ramp closures at various exits expected on CT highway",
+   "u": "https://www.courant.com/2026/12/07/ramp-closures-at-various-exits-expected-on-ct-highway/"
+  },
+  {
+   "s": "biz",
+   "d": "2026-12-07",
+   "t": "CT restaurant to close one of its seven locations next month",
+   "u": "https://www.courant.com/2026/12/07/ct-restaurant-to-close-one-of-its-seven-locations-next-month/"
+  },
   {
    "s": "safety",
    "d": "2026-12-06",
@@ -1249,6 +1261,8 @@
   "https://www.courant.com/2026/12/06/customers-lament-closing-of-a-popular-ct-bread-company-later-this-month/",
   "https://www.courant.com/2026/12/06/man-dead-following-hunting-related-shooting-in-ct-town-police-say/",
   "https://www.courant.com/2026/12/06/the-largest-nordic-spa-in-the-u-s-is-opening-in-ct-it-looks-to-reconnect-guests-with-nature/",
-  "https://www.courant.com/2026/12/06/two-people-shot-in-alleged-domestic-dispute-in-ct-town/"
+  "https://www.courant.com/2026/12/06/two-people-shot-in-alleged-domestic-dispute-in-ct-town/",
+  "https://www.courant.com/2026/12/07/ct-restaurant-to-close-one-of-its-seven-locations-next-month/",
+  "https://www.courant.com/2026/12/07/ramp-closures-at-various-exits-expected-on-ct-highway/"
  ]
 }
