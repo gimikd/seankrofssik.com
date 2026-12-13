@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-11T15:21:42+00:00",
+ "updated": "2026-12-13T21:55:06+00:00",
  "source": "https://www.courant.com/author/sean-krofssik/",
  "stories": [
+  {
+   "s": "safety",
+   "d": "2026-12-13",
+   "t": "Crash on I-84 East involving tractor trailer and CT state police cruiser shuts down highway",
+   "u": "https://www.courant.com/2026/12/13/crash-on-i-84-east-involving-tractor-trailer-and-ct-state-police-cruiser-shuts-down-highway/"
+  },
+  {
+   "s": "biz",
+   "d": "2026-12-13",
+   "t": "CT man single-handedly reviving industry that flourished in 19th century. ‘It was always my dream.’",
+   "u": "https://www.courant.com/2026/12/13/ct-man-single-handedly-reviving-industry-that-flourished-in-19th-century-it-was-always-my-dream/"
+  },
   {
    "s": "biz",
    "d": "2026-12-11",
@@ -1284,6 +1296,8 @@
   "https://www.courant.com/2026/12/07/ramp-closures-at-various-exits-expected-on-ct-highway/",
   "https://www.courant.com/2026/12/08/with-fatal-crashes-at-an-unacceptable-level-ct-looks-to-keep-drivers-safe/",
   "https://www.courant.com/2026/12/11/asian-community-helping-to-organize-ct-rally-in-memory-of-chinese-immigrant-killed-in-n-y-subway/",
-  "https://www.courant.com/2026/12/11/viral-nyc-bakery-famous-for-its-cupcakes-and-banana-pudding-is-coming-to-ct-heres-where/"
+  "https://www.courant.com/2026/12/11/viral-nyc-bakery-famous-for-its-cupcakes-and-banana-pudding-is-coming-to-ct-heres-where/",
+  "https://www.courant.com/2026/12/13/crash-on-i-84-east-involving-tractor-trailer-and-ct-state-police-cruiser-shuts-down-highway/",
+  "https://www.courant.com/2026/12/13/ct-man-single-handedly-reviving-industry-that-flourished-in-19th-century-it-was-always-my-dream/"
  ]
 }
